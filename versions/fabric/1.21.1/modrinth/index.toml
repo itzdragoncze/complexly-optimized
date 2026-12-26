@@ -2,330 +2,262 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "543f89833bf99ab262984c27d6bf2a8188f6adb9e9b0741106fba1d328dc9d46"
 
 [[files]]
 file = "config/modpack_defaults/config/dynamic_fps.json"
-hash = "f568582aab69df4e2c62eb6bd5ef1809bc4d946617aab4fe528e2a917e98dbca"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
-hash = "26f8b71328ef8dc87a44b2750254fcc87cf1b84fef111f64a4b98d5712a20c05"
 
 [[files]]
 file = "config/modpack_defaults/config/ferritecore.mixin.properties"
-hash = "81513f54851d7f9a8155ca4171004be8a28e13c0a3bf4b1151c1a630588914b2"
 
 [[files]]
 file = "config/modpack_defaults/config/kerria.json"
-hash = "51daf2342a12d3b6e9af2cdbcfc2764b039dc3f57775ee71b8e34da1196b155f"
 
 [[files]]
 file = "config/modpack_defaults/config/modernfix-mixins.properties"
-hash = "06325ec5f625919e621c04d91197279cd33758fa43ec1ab42dece4f1a9852b94"
 
 [[files]]
 file = "config/modpack_defaults/config/modmenu.json"
-hash = "8eeb4bf8b626dcfd5ad56bbd20ced0fbce19924d7e0f38e28a315625c4b171e8"
 
 [[files]]
 file = "config/modpack_defaults/config/moreculling.toml"
-hash = "98dac74a3de9b7d5b29dca88e01d72739208d085270fea9d3108c730079d9712"
 
 [[files]]
 file = "config/modpack_defaults/config/quick-pack.json"
-hash = "e65c63c2505fd2cc619109e62f7149518e6f95b4a9a50ad33533d118ba84d1b0"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "4e2c8f9943c7f46af59fadc7d9cdac763c6adb3137f89de034b24f27e3776498"
 
 [[files]]
 file = "mods/async-pack-scan.pw.toml"
-hash = "f7078a5ce8e99fc186d0339dfa9ae259b66ae8f90c0443abd0533c1679941692"
 metafile = true
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
-hash = "457092efa5c9d67ba378391c27dfe3170abb9b2b56eda0e7c9e34970fd5519a7"
 metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
 metafile = true
 
 [[files]]
 file = "mods/brute-force-culling-revamped.pw.toml"
-hash = "ce46eb3d98cc8e7653945c4f6a80a112a67d2ef01aefca182a2415fdd4665380"
 metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
 metafile = true
 
 [[files]]
 file = "mods/configmanager.pw.toml"
-hash = "c094e0f711ca57c40952049c8c3204d02c409b5535ffd8ccc60eabf119e3b83d"
 metafile = true
 
 [[files]]
 file = "mods/crash-assistant.pw.toml"
-hash = "80ee1d38ad30728520c1d65fdb17d396da6e7f9b0ae8506b74e5ca1a97ab49d5"
 metafile = true
 
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
-hash = "582070fa54fe1743a837c0351eee7ea4a79080e647d5438656d372ae9433b272"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "af8e11f163c87aa903a90472e0140e888567ab3e9c556b67dd2172c852feaf15"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
 metafile = true
 
 [[files]]
 file = "mods/fastquit.pw.toml"
-hash = "4387abb74dcfc93f9381c109fe76e7161ca7a91a1a642db4781b47f650c4ddab"
 metafile = true
 
 [[files]]
 file = "mods/fastserverpings.pw.toml"
-hash = "7d09856050dae6f7406d22c28712303e4906c57c48b4f588e8bdeed680488a19"
 metafile = true
 
 [[files]]
 file = "mods/ferrite-core.pw.toml"
-hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
 file = "mods/gnetum.pw.toml"
-hash = "f33829d81c1cc0855ca2aaf586a2ebae22ec9afe09e9f48cf6572867f8f83292"
 metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "24790ee69c64243481f6b248a05315f2311d8fdaa757e7fa327685e6b950711e"
 metafile = true
 
 [[files]]
 file = "mods/jasione.pw.toml"
-hash = "244a309e6aadedb56af43c3405e36943496a95e2773b62291420e9dd9a43317d"
 metafile = true
 
 [[files]]
 file = "mods/kerria-opt.pw.toml"
-hash = "ae67235b78d81442c9abc538c5f47ea916c5877dcde1b591c03f22c952e33837"
 metafile = true
 
 [[files]]
 file = "mods/krypton.pw.toml"
-hash = "1d1a9561a82827bfb42f36a4746ca35af6c13de81c4d2f429604af5eb5199527"
 metafile = true
 
 [[files]]
 file = "mods/lazy-language-loader.pw.toml"
-hash = "c13bb610afbe1b47bc5cdad0be172ea836c5f40ffb0468d02621be9a606dc1e3"
 metafile = true
 
 [[files]]
 file = "mods/libjf.pw.toml"
-hash = "665e23915780bf20d98f0c5b245b473324b90bad9c6ab93840f8bba4bbead6ae"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "e10e639f71700a67d7f9b9d747e1685f838d703dadd432464b54e31b26f4742b"
 metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
-hash = "fb61cbe844cc739a6bba30c703c0047f2e21e343f8d4b61e30a27d3bc5cc2840"
 metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "c0281e845413ae6290fe03483b4d1559d74ad67be1cbb04386aaff959b51cfbd"
 metafile = true
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
-hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
 
 [[files]]
 file = "mods/quick-pack.pw.toml"
-hash = "175181de7203029fec87ec4875d0a1982a2b67a384d121a0f6b1b3fb2fa45fe0"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
-hash = "2272f386d6106a691953f80822614643f0a4ef9df1cbff71fcc02caebd8ad45b"
 metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
 metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "9c30553415e8f35e17cbfc760cd125a7dc603a611f261a153b52ef65138cb519"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "dc46f3b0f1ab223be83e675fa405f20f643b8fc23aba654d7463b6f7b72b5d3c"
 metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "c65852d95ebb4032b6f688d1033e073e1eef6c0f49dc45cf66f1e20c3f8fe593"
 metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "53e01bde67391ead9e5bcf1e86479aebd9ddb0345f871ce4b49afd655b238523"
 metafile = true
 
 [[files]]
 file = "mods/windows-priority-boost.pw.toml"
-hash = "50a7fddb69cf448d69ea8fe2d59041480610b927e7b6f2a4133662f97ae60daf"
 metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
 
 [[files]]
 file = "mods/zconfig.pw.toml"
-hash = "8f353eed81effd44cc2de464f33e3c772129b15389d2427167c174784400bd23"
 metafile = true
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "735995fbc0515fd4bf94fa9a6060ada43620827cfaa9c6dae5d74d7bacc6259e"
 metafile = true
 
 [[files]]
 file = "shaderpacks/astralex.pw.toml"
-hash = "e31b1b4f2eda3f18474dc1d0a242c11a3cf8e9ada4eeede97bab77d979e5d2eb"
 metafile = true
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
-hash = "f25a34e083b05071711bb97464a0bd6c2f5fc6e4c0bc650ee2d133508c21a868"
 metafile = true
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
-hash = "15f1c95c6a4a73544631ac721fee5196a37ce7dce5e9c8830270139a802eb605"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "27654e2c28fc84bae0a3426d4cb5e08271f4f32f8682ab5a05ce896f763a51c3"
 metafile = true
 
 [[files]]
 file = "shaderpacks/hysteria-shaders.pw.toml"
-hash = "8fde2f9af229033a46f897cb7b2f81d93669c73a9633daf9aabb186b4b0bf4f8"
 metafile = true
 
 [[files]]
 file = "shaderpacks/insanity-shader.pw.toml"
-hash = "abfdf17ed54ba46bd829fb75898b76e4141e2c8ac036feebab15849b5f2f26f0"
 metafile = true
 
 [[files]]
 file = "shaderpacks/kappa-shader.pw.toml"
-hash = "d1e5e5526a0c8a1c18efbc32982149b3a05fa5210ddc67b1acdc91d7bde4ac02"
 metafile = true
 
 [[files]]
 file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
-hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
 metafile = true
 
 [[files]]
 file = "shaderpacks/mellow.pw.toml"
-hash = "65d554bc36ed73c05f58b45baed2cc66c77d8120e2a337a91d775d8ff75b60ab"
 metafile = true
 
 [[files]]
 file = "shaderpacks/miniature-shader.pw.toml"
-hash = "0f2f26736a3be534e447b12150be9688c56d0cdc14167c20aa41444fca90ca97"
 metafile = true
 
 [[files]]
 file = "shaderpacks/nostalgia-shader.pw.toml"
-hash = "45c38ced99ece596768dff923534dc9acfe5f4493ed9549b047024a9707c186c"
 metafile = true
 
 [[files]]
 file = "shaderpacks/pastel-shaders.pw.toml"
-hash = "9ed826783419dc8a7945570d6c49e9a409dd93104beb3e798717ff57d5426c9a"
 metafile = true
 
 [[files]]
 file = "shaderpacks/photon-shader.pw.toml"
-hash = "3dd66fbe29d1f5e00305e2851666de8b359584fa48c787736e233fe56ccb6992"
 metafile = true
 
 [[files]]
 file = "shaderpacks/rethinking-voxels.pw.toml"
-hash = "78d487441dc0cc23c73560a95a97202bf5ebf6d8b26911e0c5d2f6e5eca90462"
 metafile = true
 
 [[files]]
 file = "shaderpacks/solas-shader.pw.toml"
-hash = "b7d848252184ddb238fa582f4441fb283b769325cd01e2e62a04ffe0142c1c86"
 metafile = true
 
 [[files]]
 file = "shaderpacks/spooklementary.pw.toml"
-hash = "2fadf6978a108dfc0332ffaea54ff91728956c57795153e8d75b8e092a97b344"
 metafile = true
 
 [[files]]
 file = "shaderpacks/super-duper-vanilla.pw.toml"
-hash = "2c67bf2ed5eef497b39ee1e71368be280c6ab4aa3d3c9f35dbcca318321c12f5"
 metafile = true
