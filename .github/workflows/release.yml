@@ -121,6 +121,11 @@ jobs:
 
           modrinth-id: g86cHoHL
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          loaders: |
+            fabric
+            forge
+            neoforge
+            quilt
 
           files: bin/*
           version: ${{ steps.create-version.outputs.version }}
