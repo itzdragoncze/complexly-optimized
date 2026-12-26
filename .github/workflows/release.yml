@@ -63,6 +63,20 @@ jobs:
           version="${year}.${month}.${patch}"
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
+      - name: Generate changelog
+        id: changelog
+        env:
+          previous_tag: ${{ steps.previous_tag.outputs.tag }}
+        shell: bash
+        run: |
+          {
+            echo "notes<<EOF"
+            echo "## Changes since ${previous_tag}"
+            git log "${previous_tag}..HEAD" --pretty=format:"- %s (%h)"
+            echo ""
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Refresh packs
         shell: bash
         run: scripts/refresh.sh
@@ -103,6 +117,11 @@ jobs:
         with:
           github-tag: ${{ steps.create-version.outputs.version }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-generate-changelog: true
+
+          modrinth-id: g86cHoHL
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
 
           files: bin/*
           version: ${{ steps.create-version.outputs.version }}
+          changelog: ${{ steps.changelog.outputs.notes }}
