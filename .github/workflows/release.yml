@@ -127,6 +127,7 @@ jobs:
             neoforge
             quilt
 
-          files: bin/*
+          github-files: bin/*
+          modrinth-files: bin/*.mrpack
           version: ${{ steps.create-version.outputs.version }}
           changelog: ${{ steps.changelog.outputs.notes }}
