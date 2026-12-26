@@ -119,15 +119,75 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           github-generate-changelog: true
 
-          modrinth-id: g86cHoHL
-          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          loaders: |
-            fabric
-            forge
-            neoforge
-            quilt
-
           github-files: bin/*
-          modrinth-files: bin/*.mrpack
           version: ${{ steps.create-version.outputs.version }}
           changelog: ${{ steps.changelog.outputs.notes }}
+
+      - name: Publish each version to Modrinth
+        if: github.ref == env.ref
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          MODRINTH_PROJECT_ID: g86cHoHL
+          CHANGELOG: ${{ steps.changelog.outputs.notes }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in bin/*.mrpack; do
+            [[ -f "$file" ]] || continue
+            filename=$(basename "$file")
+            index=$(unzip -p "$file" modrinth.index.json)
+
+            version_number=$(jq -r '.versionId' <<< "$index")
+            game_version=$(jq -r '.dependencies.minecraft' <<< "$index")
+
+            loader=""
+            if jq -e '.dependencies["fabric-loader"]' <<< "$index" >/dev/null; then
+              loader="fabric"
+            elif jq -e '.dependencies["quilt-loader"]' <<< "$index" >/dev/null; then
+              loader="quilt"
+            elif jq -e '.dependencies["neoforge"]' <<< "$index" >/dev/null; then
+              loader="neoforge"
+            elif jq -e '.dependencies["forge"]' <<< "$index" >/dev/null; then
+              loader="forge"
+            else
+              echo "Skipping $filename: unknown loader"
+              continue
+            fi
+
+            payload=$(jq -n \
+              --arg name "$version_number" \
+              --arg version_number "$version_number" \
+              --arg changelog "$CHANGELOG" \
+              --arg game_version "$game_version" \
+              --arg loader "$loader" \
+              --arg project_id "$MODRINTH_PROJECT_ID" \
+              --arg filename "$filename" \
+              '{
+                name: $name,
+                version_number: $version_number,
+                changelog: $changelog,
+                dependencies: [],
+                game_versions: [$game_version],
+                version_type: "release",
+                loaders: [$loader],
+                featured: false,
+                project_id: $project_id,
+                file_parts: [$filename],
+                primary_file: $filename
+              }')
+
+            echo "Uploading $filename ($game_version / $loader / $version_number)..."
+            http_code=$(curl -sS -o /tmp/mr_resp.json -w "%{http_code}" \
+              -X POST "https://api.modrinth.com/v2/version" \
+              -H "Authorization: $MODRINTH_TOKEN" \
+              -H "User-Agent: itzdragoncze/complexly-optimized (release workflow)" \
+              -F "data=$payload" \
+              -F "$filename=@$file")
+
+            if [[ "$http_code" -ge 200 && "$http_code" -lt 300 ]]; then
+              echo "  [OK] $version_number"
+            else
+              echo "  [ERROR $http_code] $(cat /tmp/mr_resp.json)"
+              exit 1
+            fi
+          done
