@@ -1,0 +1,13 @@
+name = "Rethinking Voxels"
+filename = "rethinking-voxels_r0.1-beta3-fix1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kmwfVOoi/versions/i5OG3ddh/rethinking-voxels_r0.1-beta3-fix1.zip"
+hash-format = "sha512"
+hash = "6dc310331ff5d1a0f5410fb8a66ecfc56c455d86bc6df03e464e04c83171706aafc802845ae94e07b950c2739415e8a23bc81ba2847bbbd30c3d2d555881e7f1"
+
+[update]
+[update.modrinth]
+mod-id = "kmwfVOoi"
+version = "i5OG3ddh"

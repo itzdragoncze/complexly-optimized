@@ -88,6 +88,10 @@ file = "mods/immediatelyfast.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/ixeris.pw.toml"
 metafile = true
 
@@ -177,4 +181,56 @@ metafile = true
 
 [[files]]
 file = "mods/zmaterial-rule-compiler.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/astralex.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/rethinking-voxels.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/spooklementary.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/super-duper-vanilla.pw.toml"
 metafile = true

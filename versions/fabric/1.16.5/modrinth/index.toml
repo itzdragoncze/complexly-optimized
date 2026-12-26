@@ -63,6 +63,10 @@ file = "mods/indium.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/ixeris.pw.toml"
 metafile = true
 
@@ -112,4 +116,72 @@ metafile = true
 
 [[files]]
 file = "mods/yosbr.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/astralex.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/hysteria-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/insanity-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/kappa-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/nostalgia-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/pastel-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/potato-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/spooklementary.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/super-duper-vanilla.pw.toml"
 metafile = true

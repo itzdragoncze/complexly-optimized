@@ -53,3 +53,35 @@ metafile = true
 [[files]]
 file = "mods/unimixins.pw.toml"
 metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/hysteria-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/insanity-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/pastel-shaders.pw.toml"
+metafile = true
+
+[[files]]
+file = "shaderpacks/spooklementary.pw.toml"
+metafile = true

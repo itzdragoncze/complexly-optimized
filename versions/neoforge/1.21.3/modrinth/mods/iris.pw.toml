@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-neoforge-1.8.1+mc1.21.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/mRdVEpVp/iris-neoforge-1.8.1%2Bmc1.21.3.jar"
+hash-format = "sha512"
+hash = "a83afdcb9953ca6559829a56fd5111fc4f40ac80feb21bd942a22a22ad34e0be15709f6c8b155ab28f7b7c14e412010de6806b8a3050b0f7720b75e8153b92a1"
+
+[update]
+[update.modrinth]
+mod-id = "YL57xq9U"
+version = "mRdVEpVp"

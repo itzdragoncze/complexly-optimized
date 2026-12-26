@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-neoforge-1.9.7+mc1.21.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/aBn2niiX/iris-neoforge-1.9.7%2Bmc1.21.10.jar"
+hash-format = "sha512"
+hash = "70b220a8578f0d3257b7aaacd144ff229948bf83f9b09d425b1ad462d2fc94eaf015f87b7f0e8c3a8429b777bb10125cafac4fc915d74fccffa12d938362f24b"
+
+[update]
+[update.modrinth]
+mod-id = "YL57xq9U"
+version = "aBn2niiX"
